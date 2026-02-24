@@ -1,0 +1,24 @@
+# PM Reports - Git Ignore File
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Local environment variables
+.env
+.env.local
+
+# Keep markdown reports (these should be committed)
+!*.md
+
+# Keep scripts
+!*.ps1
+!*.bat
